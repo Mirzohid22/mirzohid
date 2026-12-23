@@ -4,7 +4,7 @@ import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
-const SITE_URL = "https://mirzohid.dev"; // update to your actual domain when deployed
+const SITE_URL = "https://mirzohid.online";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
